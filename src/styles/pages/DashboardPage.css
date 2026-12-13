@@ -1,0 +1,60 @@
+.dashboard-page {
+  animation: dashboard-in .2s ease-out;
+}
+.dashboard-page .page-heading {
+  margin-bottom: 22px;
+}
+.dashboard-page .page-heading h1 {
+  font-size: clamp(24px, 2.5vw, 32px);
+  letter-spacing: -.9px;
+}
+.dashboard-page .stats-grid {
+  gap: 14px;
+}
+.dashboard-page .stat-card {
+  min-height: 148px;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px #20382a08;
+}
+.dashboard-page .activity-panel,
+.dashboard-page > .data-panel {
+  border-radius: 12px;
+  box-shadow: 0 8px 28px #20382a08;
+}
+.dashboard-page .activity-panel {
+  padding: 18px 20px;
+}
+.dashboard-lists {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 16px;
+}
+.dashboard-list {
+  padding: 18px;
+}
+.dashboard-list h2 {
+  font: 700 14px Manrope,sans-serif;
+  margin: 0 0 12px;
+}
+.dashboard-list .activity-row {
+  border-top: 1px solid #f0f2f0;
+}
+@keyframes dashboard-in {
+  from {
+    opacity: .65;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media(max-width:700px) {
+  .dashboard-page .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  .dashboard-lists {
+    grid-template-columns: 1fr;
+  }
+}

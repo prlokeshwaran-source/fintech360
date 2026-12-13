@@ -1,0 +1,42 @@
+.payment-detail-card {
+  max-width: 620px;
+  padding: 24px;
+}
+.payment-detail-card h2 {
+  font: 700 17px Manrope,sans-serif;
+  margin: 20px 0 7px;
+}
+.payment-detail-card>strong {
+  display: block;
+  font: 700 28px Manrope,sans-serif;
+  margin-bottom: 22px;
+}
+.payment-detail-card dl {
+  border-top: 1px solid #edf0ed;
+  border-bottom: 1px solid #edf0ed;
+  padding: 14px 0;
+  display: grid;
+  gap: 12px;
+}
+.payment-detail-card dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+.payment-detail-card dt {
+  font-size: 10px;
+  color: #89948d;
+}
+.payment-detail-card dd {
+  font-size: 10px;
+  font-weight: 600;
+  margin: 0;
+}
+.payment-detail-card .button {
+  margin: 12px 8px 0 0;
+  text-decoration: none;
+}
+.button.secondary {
+  background: #f0f5f1;
+  color: #286344;
+}

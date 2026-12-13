@@ -1,0 +1,19 @@
+.employee-page-note {
+  color: #758179;
+  font-size: 11px;
+}
+.entity-page .page-heading h1 {
+  font-size: clamp(24px, 2.4vw, 32px);
+  letter-spacing: -.9px;
+}
+.entity-page .panel,
+.entity-page .entity-panel {
+  border-radius: 12px;
+  box-shadow: 0 8px 28px #20382a08;
+}
+.entity-row-actions button {
+  transition: background .15s ease;
+}
+.entity-row-actions button:hover {
+  background: #dcece0;
+}

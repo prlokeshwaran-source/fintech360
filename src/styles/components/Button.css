@@ -1,0 +1,35 @@
+.button {
+  height: 40px;
+  border: 0;
+  border-radius: 7px;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background .15s ease,transform .15s ease;
+}
+.button:active {
+  transform: translateY(1px);
+}
+.button.primary {
+  background: #155c43;
+  color: #fff;
+  box-shadow: 0 3px 8px #155c431c;
+}
+.button.primary:hover {
+  background: #1b7652;
+}
+.button:disabled {
+  opacity: .62;
+  cursor: wait;
+}
+.button.full {
+  width: 100%;
+  margin-top: 8px;
+}
+.button span {
+  font-size: 16px;
+}

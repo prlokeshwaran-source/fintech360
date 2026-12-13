@@ -1,0 +1,19 @@
+.loading-state {
+  min-height: 160px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 8px;
+  color: #89948d;
+  font-size: 11px;
+}
+.loading-state span {
+  color: #86a98d;
+  font-size: 24px;
+  animation: loader-turn 1.2s linear infinite;
+}
+@keyframes loader-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}

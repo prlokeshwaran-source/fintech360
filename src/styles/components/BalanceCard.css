@@ -1,0 +1,18 @@
+.balance-card {
+  background: #155c43;
+  color: white;
+  border-color: #155c43;
+}
+.balance-card .stat-top {
+  color: #d0e2d6;
+}
+.balance-card .stat-icon {
+  background: #ffffff24;
+  color: #fff;
+}
+.balance-card>strong {
+  display: block;
+  font: 700 27px Manrope,sans-serif;
+  letter-spacing: -.7px;
+  margin-top: 11px;
+}

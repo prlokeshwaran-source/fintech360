@@ -1,0 +1,27 @@
+.notification-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #edf0ed;
+}
+.notification-card-copy {
+  flex: 1;
+}
+.notification-card-copy strong,.notification-card-copy small {
+  display: block;
+}
+.notification-card-copy strong {
+  font-size: 11px;
+}
+.notification-card-copy small {
+  font-size: 9px;
+  color: #89948d;
+  margin-top: 4px;
+}
+.notification-unread {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d48754;
+}

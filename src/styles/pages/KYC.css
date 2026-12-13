@@ -1,0 +1,69 @@
+.kyc-page {
+  animation: kyc-in .2s ease-out;
+}
+.kyc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.kyc-card {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.kyc-card h2,.kyc-records h2 {
+  font: 700 14px Manrope,sans-serif;
+  margin: 0;
+}
+.kyc-card p,.kyc-records .panel-heading p {
+  font-size: 10px;
+  color: #849088;
+  margin: -7px 0 2px;
+}
+.kyc-card label {
+  display: grid;
+  gap: 7px;
+  font-size: 10px;
+  font-weight: 600;
+  color: #526057;
+}
+.kyc-card input,.kyc-card select {
+  height: 40px;
+  border: 1px solid #e5ebe6;
+  border-radius: 6px;
+  background: white;
+  padding: 0 10px;
+  font-size: 11px;
+}
+.kyc-card .button {
+  align-self: flex-start;
+}
+.kyc-card .file-drop input {
+  height: auto;
+  padding: 10px;
+}
+.kyc-card .file-drop span {
+  font-weight: 400;
+  color: #89948d;
+}
+.kyc-records {
+  padding: 18px;
+}
+.kyc-records .panel-heading {
+  margin-bottom: 12px;
+}
+@keyframes kyc-in {
+  from {
+    opacity: .6;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media(max-width:780px) {
+  .kyc-grid {
+    grid-template-columns: 1fr;
+  }
+}

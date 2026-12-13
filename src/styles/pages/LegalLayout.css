@@ -1,0 +1,111 @@
+.legal-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f7f9f7;
+  color: #18251f;
+}
+.legal-header {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(20px, 6vw, 88px);
+  border-bottom: 1px solid #e7ece8;
+  background: #fff;
+}
+.legal-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #18251f;
+  font: 800 18px Manrope,sans-serif;
+  text-decoration: none;
+}
+.legal-back {
+  color: #286344;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.legal-back span {
+  margin-left: 6px;
+  font-size: 15px;
+}
+.legal-content {
+  width: min(820px, calc(100% - 40px));
+  margin: 56px auto 72px;
+  flex: 1;
+}
+.legal-content > .eyebrow {
+  color: #558063;
+}
+.legal-content h1 {
+  margin: 12px 0 10px;
+  font: 800 clamp(30px, 5vw, 42px)/1.15 Manrope,sans-serif;
+  letter-spacing: -1.5px;
+}
+.legal-intro {
+  max-width: 680px;
+  margin: 0;
+  color: #66736a;
+  font-size: 14px;
+  line-height: 1.75;
+}
+.legal-updated {
+  margin: 18px 0 32px;
+  color: #8a958d;
+  font-size: 11px;
+}
+.legal-sections {
+  display: grid;
+  gap: 12px;
+}
+.legal-sections section {
+  padding: 20px 22px;
+  border: 1px solid #e8ede9;
+  border-radius: 10px;
+  background: #fff;
+}
+.legal-sections h2 {
+  margin: 0 0 8px;
+  color: #26382d;
+  font: 700 15px Manrope,sans-serif;
+}
+.legal-sections p {
+  margin: 0;
+  color: #637067;
+  font-size: 12px;
+  line-height: 1.75;
+}
+.legal-sections a,
+.legal-footer a {
+  color: #286344;
+  font-weight: 600;
+  text-decoration: none;
+}
+.legal-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px clamp(20px, 6vw, 88px);
+  border-top: 1px solid #e7ece8;
+  background: #fff;
+  color: #89948d;
+  font-size: 10px;
+}
+@media (max-width: 600px) {
+  .legal-header {
+    min-height: 62px;
+  }
+  .legal-content {
+    margin: 34px auto 44px;
+  }
+  .legal-sections section {
+    padding: 17px;
+  }
+  .legal-footer {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

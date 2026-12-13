@@ -1,0 +1,16 @@
+html,body,#root {
+  min-height: 100%;
+  margin: 0;
+}
+body {
+  font-family: 'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+button {
+  font-family: inherit;
+}
+::selection {
+  background: #d9eadc;
+  color: #155c43;
+}

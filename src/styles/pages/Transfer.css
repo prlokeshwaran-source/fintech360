@@ -1,0 +1,24 @@
+.transfer-page-form {
+  max-width: 640px;
+  padding: 22px;
+  display: grid;
+  gap: 15px;
+}
+.transfer-page-form label {
+  display: grid;
+  gap: 7px;
+  font-size: 10px;
+  font-weight: 600;
+  color: #526057;
+}
+.transfer-page-form input,.transfer-page-form select {
+  height: 41px;
+  border: 1px solid #e5ebe6;
+  border-radius: 6px;
+  padding: 0 11px;
+  background: #fff;
+  font-size: 11px;
+}
+.statement-error {
+  max-width: 440px;
+}

@@ -1,0 +1,14 @@
+.statement-page {
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px;
+}
+.statement-page p {
+  color: #89948d;
+  font-size: 11px;
+}
+.statement-error {
+  margin-top: 12px;
+}

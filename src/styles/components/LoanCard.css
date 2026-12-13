@@ -1,0 +1,23 @@
+.loan-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #e9eeea;
+  border-radius: 8px;
+  background: #fff;
+}
+.loan-card-main {
+  flex: 1;
+}
+.loan-card-main strong,.loan-card-main small {
+  display: block;
+}
+.loan-card-main strong {
+  font-size: 11px;
+}
+.loan-card-main small {
+  font-size: 9px;
+  color: #929b95;
+  margin-top: 4px;
+}

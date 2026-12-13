@@ -1,0 +1,28 @@
+.table-wrap table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 11px;
+  text-align: left;
+}
+.table-wrap th {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: #8d9890;
+  font-weight: 600;
+  background: #fafbfa;
+}
+.table-wrap td,.table-wrap th {
+  padding: 12px 10px;
+  border-bottom: 1px solid #eef1ee;
+  white-space: nowrap;
+}
+.table-wrap td {
+  color: #58645c;
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.table-wrap tr:hover td {
+  background: #fbfcfb;
+}

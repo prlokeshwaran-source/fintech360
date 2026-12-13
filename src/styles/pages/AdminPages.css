@@ -1,0 +1,78 @@
+.admin-page {
+  animation: admin-in .2s ease-out;
+}
+.admin-page .page-heading {
+  margin-bottom: 23px;
+}
+.admin-page .page-heading h1 {
+  font-size: clamp(24px, 2.4vw, 32px);
+  letter-spacing: -.9px;
+}
+.admin-page .panel {
+  border-radius: 12px;
+  box-shadow: 0 8px 28px #20382a08;
+}
+.fraud-summary,.admin-table-panel {
+  padding: 19px;
+  margin-bottom: 15px;
+}
+.fraud-summary pre {
+  font: 11px/1.6 Consolas,monospace;
+  color: #526057;
+  white-space: pre-wrap;
+  margin: 15px 0 0;
+}
+.admin-table-panel .panel-heading {
+  margin-bottom: 12px;
+}
+.admin-table-panel h2 {
+  font: 700 14px Manrope,sans-serif;
+  margin: 0 0 4px;
+}
+.admin-table-panel p {
+  font-size: 10px;
+  color: #89948d;
+  margin: 0;
+}
+.report-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.report-metric {
+  min-height: 110px;
+  padding: 17px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.report-metric span {
+  color: #7f8a82;
+  font-size: 10px;
+  text-transform: capitalize;
+}
+.report-metric strong {
+  color: #1b4934;
+  font: 700 23px Manrope,sans-serif;
+}
+.report-summary {
+  padding: 21px;
+  line-height: 1.7;
+}
+.report-summary p {
+  margin: 13px 0 0;
+  color: #58645c;
+  font-size: 12px;
+  white-space: pre-wrap;
+}
+@keyframes admin-in {
+  from {
+    opacity: .65;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

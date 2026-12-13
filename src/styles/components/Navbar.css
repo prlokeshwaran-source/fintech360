@@ -1,0 +1,18 @@
+.role-navbar {
+  height: 66px;
+  background: #fff;
+  border-bottom: 1px solid #e9eeea;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+.role-navbar-title {
+  font: 600 12px Manrope,sans-serif;
+  color: #46534b;
+}
+.role-navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}

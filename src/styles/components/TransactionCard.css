@@ -1,0 +1,33 @@
+.transaction-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid #f0f2f0;
+}
+.transaction-card .activity-symbol {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #f1f5f1;
+  color: #36714e;
+}
+.transaction-card-copy {
+  flex: 1;
+}
+.transaction-card-copy strong,.transaction-card-copy small {
+  display: block;
+}
+.transaction-card-copy strong {
+  font-size: 10px;
+}
+.transaction-card-copy small {
+  font-size: 9px;
+  color: #929b95;
+  margin-top: 4px;
+}
+.transaction-card-amount {
+  font-size: 10px;
+}

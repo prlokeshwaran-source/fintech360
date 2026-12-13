@@ -1,0 +1,48 @@
+.account-detail-card {
+  max-width: 720px;
+  padding: 23px;
+}
+.account-detail-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.account-detail-title>div {
+  flex: 1;
+}
+.account-detail-title h2 {
+  font: 700 15px Manrope,sans-serif;
+  margin: 0 0 4px;
+}
+.account-detail-title p {
+  font-size: 10px;
+  color: #89948d;
+  margin: 0;
+}
+.account-detail-balance {
+  display: block;
+  font: 700 30px Manrope,sans-serif;
+  margin: 28px 0;
+}
+.account-detail-card dl {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 12px;
+  margin: 0;
+  padding-top: 17px;
+  border-top: 1px solid #edf0ed;
+}
+.account-detail-card dt {
+  font-size: 9px;
+  color: #89948d;
+}
+.account-detail-card dd {
+  font-size: 11px;
+  font-weight: 600;
+  margin: 6px 0 0;
+}
+@media(max-width:560px) {
+  .account-detail-card dl {
+    grid-template-columns: 1fr 1fr;
+  }
+}

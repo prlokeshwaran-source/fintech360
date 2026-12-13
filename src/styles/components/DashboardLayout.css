@@ -1,0 +1,56 @@
+.role-dashboard-layout {
+  min-height: 100vh;
+  background: #f7f9f7;
+  display: grid;
+  grid-template-columns: 250px minmax(0,1fr);
+}
+.role-dashboard-main {
+  min-width: 0;
+}
+.role-dashboard-content {
+  padding: 28px 34px;
+}
+.role-dashboard-content > .content {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+.role-dashboard-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 34px;
+  border-top: 1px solid #e9eeea;
+  background: #fff;
+  color: #89948d;
+  font-size: 10px;
+}
+.role-dashboard-footer a {
+  color: #286344;
+  font-weight: 600;
+  text-decoration: none;
+}
+@media(max-width:760px) {
+  .role-dashboard-layout {
+    grid-template-columns: 1fr;
+  }
+  .role-sidebar {
+    min-height: auto;
+    width: 100%;
+    padding: 12px;
+  }
+  .role-sidebar nav {
+    display: flex;
+    overflow: auto;
+    margin-top: 12px;
+  }
+  .role-dashboard-content {
+    padding: 18px;
+  }
+  .role-dashboard-footer {
+    flex-direction: column;
+    gap: 7px;
+    padding: 14px 18px;
+  }
+}
