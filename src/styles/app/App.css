@@ -237,6 +237,7 @@ button {
   height: 6px;
   border-radius: 50%;
   background: #48a66f;
+  animation: live-status 1.8s ease-out infinite;
 }
 .icon-button {
   position: relative;
@@ -397,6 +398,26 @@ button {
   flex: 1;
   border-radius: 3px 3px 0 0;
   background: #ffffff18;
+  transform-origin: bottom;
+  animation: chart-breathe 2.8s ease-in-out infinite alternate;
+}
+.balance-chart i:nth-child(2n) { animation-delay: -1.1s; }
+.balance-chart i:nth-child(3n) { animation-delay: -.6s; }
+.route-transition { animation: route-enter .32s ease-out both; }
+@keyframes route-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes live-status {
+  0%, 100% { box-shadow: 0 0 0 0 #48a66f55; }
+  55% { box-shadow: 0 0 0 5px #48a66f00; }
+}
+@keyframes chart-breathe {
+  from { filter: brightness(.86); }
+  to { filter: brightness(1.22); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }
 .balance-chart i:nth-child(1) {
   height: 34%;
