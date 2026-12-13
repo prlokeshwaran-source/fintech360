@@ -144,7 +144,7 @@ export default function EntityPage({
               </td>)}
               {rowActions.length > 0 && <td>
                 <div className="entity-row-actions">
-                  {rowActions.map(action => <button key={action.label}
+                  {rowActions.filter(action => !action.show || action.show(row)).map(action => <button key={action.label}
                     onClick={() => runAction(action, row)}>
                     {action.label}
                   </button>)}

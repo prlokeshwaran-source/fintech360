@@ -50,6 +50,20 @@ export default function Users() {
       enabled: true
     }),
     success: 'User access updated.'
+  }, {
+    label: 'Enable face sign-in',
+    method: 'PATCH',
+    path: row => `/api/admin/users/${row.id}`,
+    body: () => ({ faceAuthEnabled: true }),
+    show: row => row.role === 'CUSTOMER' && !row.faceAuthEnabled,
+    success: 'Face sign-in enabled. The customer can now use face sign-in.'
+  }, {
+    label: 'Disable face sign-in',
+    method: 'PATCH',
+    path: row => `/api/admin/users/${row.id}`,
+    body: () => ({ faceAuthEnabled: false }),
+    show: row => row.role === 'CUSTOMER' && row.faceAuthEnabled,
+    success: 'Face sign-in disabled for this customer.'
   }]} />;
 }
 

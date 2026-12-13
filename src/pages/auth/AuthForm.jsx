@@ -40,7 +40,15 @@ export default function AuthForm({
         signIn(result);
       }
     } catch (e) {
-      setError(e.message);
+      if (face && e.status === 401 && !sessionId) {
+        setError('Face sign-in is unavailable for this account. Ask your bank administrator to enable it after your KYC documents are verified.');
+      } else if (face && e.status === 401) {
+        setError('Face verification was rejected. Start a new challenge and complete the live face check, then try again.');
+      } else if (face && e.status === 409) {
+        setError('The live face check is not finished yet. Complete it, then try again. If no camera check opened, face sign-in is not fully configured for this app.');
+      } else {
+        setError(e.message);
+      }
     } finally {
       setBusy(false);
     }
