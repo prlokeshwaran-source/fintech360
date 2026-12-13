@@ -15,7 +15,7 @@ const fields = [{
   name: 'role',
   label: 'Role',
   type: 'select',
-  options: ['CUSTOMER', 'EMPLOYEE', 'ADMIN']
+  options: ['CUSTOMER', 'EMPLOYEE']
 }];
 const wrapUser = form => ({
   user: {

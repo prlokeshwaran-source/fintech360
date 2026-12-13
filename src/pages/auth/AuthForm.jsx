@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useAuth } from '../../hooks/useAuth';
-import { completeFaceSignIn, createFaceChallenge, login, register } from '../../services/authService';
+import { completeFaceSignIn, createFaceChallenge, login } from '../../services/authService';
 import '../../styles/pages/AuthPages.css';
 export default function AuthForm({
   initialMode = 'login',
@@ -9,7 +9,7 @@ export default function AuthForm({
   const {
     signIn
   } = useAuth();
-  const [mode, setMode] = useState(initialMode);
+  const mode = initialMode;
   const [values, setValues] = useState({
     name: '',
     email: '',
@@ -20,6 +20,7 @@ export default function AuthForm({
   const [face, setFace] = useState(initialFace);
   const [sessionId, setSessionId] = useState('');
   const [notice, setNotice] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const submit = async event => {
     event.preventDefault();
     setError('');
@@ -33,7 +34,7 @@ export default function AuthForm({
         const result = face ? await completeFaceSignIn({
           email: values.email,
           sessionId
-        }) : mode === 'register' ? await register(values) : await login({
+        }) : await login({
           email: values.email,
           password: values.password
         });
@@ -95,16 +96,6 @@ export default function AuthForm({
           {face ? 'Enter your email to start secure face authentication.' : 'Enter your details to continue to finbank360.'}
         </p>
         <form onSubmit={submit}>
-          {mode === 'register' && !face && <label>
-            Full name
-            <input required
-              value={values.name}
-              onChange={e => setValues({
-              ...values,
-              name: e.target.value
-            })}
-              placeholder="Asha Rao" />
-          </label>}
           <label>
             Email address
             <input type="email"
@@ -118,15 +109,15 @@ export default function AuthForm({
           </label>
           {!face && <label>
             Password
-            <input type="password"
-              required
-              minLength="8"
-              value={values.password}
-              onChange={e => setValues({
-              ...values,
-              password: e.target.value
-            })}
-              placeholder="Enter your password" />
+            <span className="password-field">
+              <input type={showPassword ? 'text' : 'password'}
+                required
+                minLength="8"
+                value={values.password}
+                onChange={e => setValues({ ...values, password: e.target.value })}
+                placeholder="For employee or administrator accounts" />
+              <button type="button" className="password-toggle" aria-label={showPassword ? 'Hide password' : 'Show password'} onClick={() => setShowPassword(!showPassword)}>{showPassword ? 'Hide' : 'Show'}</button>
+            </span>
           </label>}
           {error && <div className="alert error">
             {error}
@@ -136,7 +127,7 @@ export default function AuthForm({
           </div>}
           <button className="button primary full"
             disabled={busy}>
-            {busy ? 'Please wait...' : face && !sessionId ? 'Start face challenge' : face ? 'Complete sign in' : mode === 'login' ? 'Sign in' : 'Create account'}
+            {busy ? 'Please wait...' : face && !sessionId ? 'Start face challenge' : face ? 'Complete sign in' : 'Sign in'}
             {' '}
             <span className="button-arrow" aria-hidden="true" />
           </button>
@@ -149,19 +140,9 @@ export default function AuthForm({
           setError('');
         }}>
           <span className="face-icon" aria-hidden="true" />
-          {face ? 'Use password instead' : 'Sign in with face'}
+          {face ? 'Use employee or admin password' : 'Customer? Sign in with face'}
         </button>
-        <div className="auth-switch">
-          {mode === 'login' ? 'New to finbank360?' : 'Already have an account?'} 
-          {' '}
-          <button className="text-button"
-            onClick={() => {
-            setMode(mode === 'login' ? 'register' : 'login');
-            setFace(false);
-          }}>
-            {mode === 'login' ? 'Create an account' : 'Sign in'}
-          </button>
-        </div>
+        <p className="auth-switch">Customer accounts are created by your bank administrator. Customer access uses face sign-in only.</p>
       </div>
       <div className="auth-legal">
         By continuing, you agree to our

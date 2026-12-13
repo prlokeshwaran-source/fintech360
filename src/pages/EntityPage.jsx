@@ -27,6 +27,7 @@ export default function EntityPage({
   const [form, setForm] = useState({});
   const [modal, setModal] = useState(false);
   const [saving, setSaving] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
   const load = useCallback(async () => {
     setLoading(true);
     setError('');
@@ -195,15 +196,15 @@ export default function EntityPage({
                 value={option}>
                 {option}
               </option>)}
-            </select> : <input required={field.required !== false}
-              type={field.type || 'text'}
+            </select> : <span className={field.type === 'password' ? 'password-field' : undefined}><input required={field.required !== false}
+              type={field.type === 'password' && showPassword ? 'text' : field.type || 'text'}
               min={field.min}
               value={form[field.name] || ''}
               onChange={event => setForm({
               ...form,
               [field.name]: event.target.value
-            })}
-              placeholder={field.placeholder || ''} />}
+              })}
+              placeholder={field.placeholder || ''} />{field.type === 'password' && <button type="button" className="password-toggle" aria-label={showPassword ? 'Hide password' : 'Show password'} onClick={() => setShowPassword(!showPassword)}>{showPassword ? 'Hide' : 'Show'}</button>}</span>}
           </label>)}
           <button className="button primary full"
             disabled={saving}>

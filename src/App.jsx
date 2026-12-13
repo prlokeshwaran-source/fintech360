@@ -42,6 +42,7 @@ const navigationByRole = {
     'Fraud',
     'Reports',
     'Audit',
+    'Face Auth Activity',
   ],
 };
 
@@ -74,6 +75,7 @@ function Portal() {
       Fraud: base.fraud,
       Reports: base.reports,
       Audit: base.audit,
+      'Face Auth Activity': base.faceAuthEvents,
     };
     return labels;
   }, [role]);

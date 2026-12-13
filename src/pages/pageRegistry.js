@@ -20,6 +20,7 @@ import AdminTransactions from './admin/Transactions';
 import Fraud from './admin/Fraud';
 import Reports from './admin/Reports';
 import AuditLogs from './admin/AuditLogs';
+import FaceAuthEvents from './admin/FaceAuthEvents';
 const pageRegistry = {
   CUSTOMER: {
     Profile,
@@ -47,7 +48,8 @@ const pageRegistry = {
     Transactions: AdminTransactions,
     Fraud,
     Reports,
-    Audit: AuditLogs
+    Audit: AuditLogs,
+    'Face Auth Activity': FaceAuthEvents
   }
 };
 export default function resolvePage(role, page) {

@@ -11,6 +11,8 @@ export default function ChangePassword() {
   });
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
+  const [showCurrent, setShowCurrent] = useState(false);
+  const [showNew, setShowNew] = useState(false);
   const submit = async event => {
     event.preventDefault();
     setError('');
@@ -34,24 +36,24 @@ export default function ChangePassword() {
       onSubmit={submit}>
       <label>
         Current password
-        <input required
-          type="password"
-          value={form.currentPassword}
-          onChange={e => setForm({
-          ...form,
-          currentPassword: e.target.value
-        })} />
+        <span className="password-field">
+          <input required
+            type={showCurrent ? 'text' : 'password'}
+            value={form.currentPassword}
+            onChange={e => setForm({ ...form, currentPassword: e.target.value })} />
+          <button type="button" className="password-toggle" aria-label={showCurrent ? 'Hide password' : 'Show password'} onClick={() => setShowCurrent(!showCurrent)}>{showCurrent ? 'Hide' : 'Show'}</button>
+        </span>
       </label>
       <label>
         New password
-        <input required
-          minLength="8"
-          type="password"
-          value={form.newPassword}
-          onChange={e => setForm({
-          ...form,
-          newPassword: e.target.value
-        })} />
+        <span className="password-field">
+          <input required
+            minLength="8"
+            type={showNew ? 'text' : 'password'}
+            value={form.newPassword}
+            onChange={e => setForm({ ...form, newPassword: e.target.value })} />
+          <button type="button" className="password-toggle" aria-label={showNew ? 'Hide password' : 'Show password'} onClick={() => setShowNew(!showNew)}>{showNew ? 'Hide' : 'Show'}</button>
+        </span>
       </label>
       {error && <div className="alert error">
         {error}

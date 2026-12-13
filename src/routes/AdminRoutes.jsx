@@ -5,7 +5,8 @@ const AdminRoutes = Object.freeze({
   transactions: '/admin/transactions',
   fraud: '/admin/fraud',
   reports: '/admin/reports',
-  audit: '/admin/audit'
+  audit: '/admin/audit',
+  faceAuthEvents: '/admin/face-auth-events'
 });
 export default AdminRoutes;
 
